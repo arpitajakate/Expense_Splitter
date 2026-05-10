@@ -1,0 +1,403 @@
+body {
+
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* CONTAINER */
+
+.container {
+
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADINGS */
+
+h1 {
+
+    text-align: center;
+    color: #333;
+}
+
+/* CARD */
+
+.card {
+
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+
+    box-shadow:
+        0px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* PANEL CARD */
+
+.panel-card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 2px 12px rgba(0,0,0,0.08);
+}
+
+/* INPUT */
+
+input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    box-sizing: border-box;
+}
+
+/* BUTTON */
+
+button {
+
+    padding: 12px;
+
+    margin-top: 15px;
+
+    background-color: #007bff;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+/* FULL WIDTH BUTTON */
+
+.full-btn {
+
+    width: 100%;
+}
+
+/* BUTTON HOVER */
+
+button:hover {
+
+    background-color: #0056b3;
+}
+
+/* TABLE */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+}
+
+table th,
+table td {
+
+    border: 1px solid #ddd;
+
+    padding: 12px;
+
+    text-align: center;
+}
+
+table th {
+
+    background-color: #007bff;
+
+    color: white;
+}
+
+/* =========================================
+   LOGIN PAGE
+========================================= */
+
+.login-page {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed,
+            #db2777
+        );
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-family: 'Inter', sans-serif;
+}
+
+/* LOGIN CONTAINER */
+
+.login-container {
+
+    width: 100%;
+
+    max-width: 420px;
+
+    padding: 20px;
+}
+
+/* LOGIN CARD */
+
+.login-card {
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.2);
+
+    animation: fadeIn 0.6s ease;
+}
+
+/* LOGIN TITLE */
+
+.login-title {
+
+    text-align: center;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+    background:
+        linear-gradient(
+            to right,
+            #2563eb,
+            #7c3aed
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+/* LOGIN SUBTITLE */
+
+.login-subtitle {
+
+    text-align: center;
+
+    color: #666;
+
+    margin-bottom: 30px;
+}
+
+/* HEADER */
+
+.expense-header-title {
+
+    font-size: 40px;
+
+    font-weight: 700;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #111827;
+}
+
+.expense-header-secondary {
+
+    color: #6b7280;
+
+    font-size: 18px;
+}
+
+/* CHIPS */
+
+.chip-container {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+.chip-input {
+
+    flex: 1;
+
+    min-width: 200px;
+}
+
+/* BALANCE COLORS */
+
+.balance-positive {
+
+    color: green;
+
+    font-weight: 600;
+}
+
+.balance-negative {
+
+    color: red;
+
+    font-weight: 600;
+}
+
+.balance-zero {
+
+    color: #555;
+
+    font-weight: 600;
+}
+
+/* NAVBAR */
+
+.navbar-brand {
+
+    font-size: 24px;
+}
+
+/* FOOTER */
+
+.footer-section {
+
+    background: #111827;
+
+    color: white;
+
+    padding: 40px 20px;
+
+    margin-top: 60px;
+}
+
+.footer-title {
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+.footer-heading {
+
+    font-size: 18px;
+
+    margin-bottom: 15px;
+}
+
+.footer-text {
+
+    color: #d1d5db;
+
+    line-height: 1.8;
+}
+
+.footer-links {
+
+    list-style: none;
+
+    padding: 0;
+}
+
+.footer-links li {
+
+    margin-bottom: 10px;
+
+    color: #d1d5db;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.footer-links li:hover {
+
+    color: #ffffff;
+
+    padding-left: 5px;
+}
+
+.footer-line {
+
+    border-color: rgba(255,255,255,0.1);
+
+    margin-top: 20px;
+}
+
+.footer-bottom {
+
+    color: #9ca3af;
+
+    font-size: 14px;
+
+    padding-top: 10px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .expense-header-title {
+
+        font-size: 30px;
+    }
+
+    .panel-card {
+
+        padding: 18px;
+    }
+
+    .navbar-brand {
+
+        font-size: 20px;
+    }
+}
